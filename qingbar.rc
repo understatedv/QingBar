@@ -1,0 +1,30 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "app.ico"
+1 24 "traysense.manifest"
+101 RCDATA "pawnio/IntelMSR.bin"
+102 RCDATA "pawnio/AMDFamily17.bin"
+103 RCDATA "guard.js"
+1 VERSIONINFO
+ FILEVERSION 1,0,4,0
+ PRODUCTVERSION 1,0,4,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "轻栏 · 0.3x 倍率助手和硬件监控\0"
+   VALUE "ProductName", "轻栏\0"
+   VALUE "FileVersion", "1.0.4\0"
+   VALUE "ProductVersion", "1.0.4\0"
+   VALUE "InternalName", "QingBar\0"
+   VALUE "LegalCopyright", "© 2026 umln | Based on TraySense © 2026 DMTWEAKS | AGPL-3.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0804, 1200
+ END
+END

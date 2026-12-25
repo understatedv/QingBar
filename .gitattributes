@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+*.bin binary
+/pawnio/COPYING -text
+/pawnio/src/** -text
